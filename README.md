@@ -14,5 +14,17 @@ A simple Java CLI-based Library Management System developed for the Syntecxhub J
 - ArrayList
 - OOP Concepts
 
+## How to Run
+```bash
+javac Book.java LibraryCatalog.java LibraryManagementSystem.java
+java LibraryManagementSystem
+```
+
+## Running Tests
+```bash
+javac -Xlint:all Book.java LibraryCatalog.java LibraryManagementSystem.java LibraryCatalogTest.java
+java LibraryCatalogTest
+```
+
 ## Author
 Purva Gattani
